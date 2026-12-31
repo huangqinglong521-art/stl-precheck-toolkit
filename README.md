@@ -26,3 +26,8 @@ Want the full workflow — from STL precheck to orientation, supports, and slici
 ## Contributing
 
 Issues and pull requests are welcome. If a check gives a false alarm on your part, please open an issue with the STL details.
+
+
+## Muse
+
+Muse invite code: BSVL2S
